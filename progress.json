@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:04:42.232Z",
+  "generated_at": "2026-12-08T01:10:53.482Z",
   "items": {
     "problem:121": {
       "kind": "problem",
@@ -257,6 +257,19 @@
       "last_pushed_at": "2026-12-08T01:04:41.514Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:116": {
+      "kind": "problem",
+      "id": "116",
+      "title": "Derivative of a Polynomial",
+      "difficulty": "easy",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/116",
+      "path": "problems/0116-derivative-of-a-polynomial",
+      "first_solved_at": "2026-12-08T01:10:51.340Z",
+      "last_pushed_at": "2026-12-08T01:10:51.340Z",
+      "language": "python",
+      "lines": 3
     }
   }
 }
