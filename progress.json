@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:45:21.285Z",
+  "generated_at": "2026-12-08T01:04:42.232Z",
   "items": {
     "problem:121": {
       "kind": "problem",
@@ -244,6 +244,19 @@
       "path": "math/0008-vector-norms-and-linear-independence",
       "first_solved_at": "2026-12-08T00:45:12.933Z",
       "last_pushed_at": "2026-12-08T00:45:20.632Z"
+    },
+    "problem:2": {
+      "kind": "problem",
+      "id": "2",
+      "title": "Transpose of a Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/2",
+      "path": "problems/0002-transpose-of-a-matrix",
+      "first_solved_at": "2026-12-08T01:04:41.514Z",
+      "last_pushed_at": "2026-12-08T01:04:41.514Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
