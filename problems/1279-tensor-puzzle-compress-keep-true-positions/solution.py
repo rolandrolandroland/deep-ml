@@ -5,5 +5,5 @@ def compress(g: np.ndarray, v: np.ndarray) -> np.ndarray:
     # Your code here
     vg = v[g]
     z = np.zeros_like(v)
-    z[0:len(vg)] = vg
+    z[:len(vg)] = vg
     return z
